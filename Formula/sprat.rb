@@ -1,28 +1,28 @@
 class Sprat < Formula
   desc "Product manager for every Claude Code agent on your machine"
   homepage "https://sprat.dev"
-  version "0.4.8"
+  version "0.4.9"
   license :cannot_represent
 
   on_macos do
     on_arm do
-      url "https://github.com/sprathq/sprat-releases/releases/download/v0.4.8/sprat-0.4.8-macos-arm64.tar.gz"
-      sha256 "270b1413d30e98f2706035a5800a0e087f47936e0db2505a896f2fa41b564959"
+      url "https://github.com/sprathq/sprat-releases/releases/download/v0.4.9/sprat-0.4.9-macos-arm64.tar.gz"
+      sha256 "52183a6884d52da35795cecf4b997e6796f0d57c867dec2b5142e6e8463250c3"
     end
     on_intel do
-      url "https://github.com/sprathq/sprat-releases/releases/download/v0.4.8/sprat-0.4.8-macos-x86_64.tar.gz"
-      sha256 "36ee3113212ec5c8e10c4e237c3c99f15765b8f1a71b17ab983d2853e933168d"
+      url "https://github.com/sprathq/sprat-releases/releases/download/v0.4.9/sprat-0.4.9-macos-x86_64.tar.gz"
+      sha256 "20dd73a625611b3e9ae7dcda6cfc9ae844be9bd2b9039faee7e8b379032603f2"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/sprathq/sprat-releases/releases/download/v0.4.8/sprat-0.4.8-linux-arm64.tar.gz"
-      sha256 "bdfbdb51c2e2b92084d4ad1cc55c14b88e02ad0105add71473c8a1c97068944c"
+      url "https://github.com/sprathq/sprat-releases/releases/download/v0.4.9/sprat-0.4.9-linux-arm64.tar.gz"
+      sha256 "68eb8c98ba006336aaf8814e898d81e84e39d6264e39d1773b7bd46a76be95f4"
     end
     on_intel do
-      url "https://github.com/sprathq/sprat-releases/releases/download/v0.4.8/sprat-0.4.8-linux-x86_64.tar.gz"
-      sha256 "4e6f7463b8616c9f6dc76bb01aaebab3cd080cf418d911b35edd0a356d860215"
+      url "https://github.com/sprathq/sprat-releases/releases/download/v0.4.9/sprat-0.4.9-linux-x86_64.tar.gz"
+      sha256 "3cc8f3777d8af54dfa75fe6dccb834dd4a229b2f177e21249a02d60d959a5fe5"
     end
   end
 
